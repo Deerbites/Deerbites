@@ -13,7 +13,7 @@
 </div> <div align="center">
  
  
-   [‎ ‎新book ‎](https://deerbites.atabook.org/?page=1)    [decomytree](https://decomytree.net/t/995sA3)
+   [‎ ‎新book ‎](https://deerbites.atabook.org/?page=1)    [Colormytree](https://colormytree.me/2026/01KBWWRBPQM3QKYK066T03DGRK)
 
 
 
