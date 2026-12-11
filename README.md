@@ -7,7 +7,7 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Cormorant+Upright&duration=5100&pause=300&center=true&width=750&lines=I+wanna+gran+both+your+shoulders+and+shake+baby;+Snap+out+of+it+;I+get+the+feelin+I+left+it+too+late,+But+baby;+Snap+out+of+it!&color=5e2077" /
+  <img src="https://readme-typing-svg.demolab.com/?font=Cormorant+Upright&duration=5100&pause=300&center=true&width=750&lines=I+wanna+grab+both+your+shoulders+and+shake+baby;+Snap+out+of+it+;I+get+the+feelin+I+left+it+too+late,+But+baby;+Snap+out+of+it!&color=5e2077" /
   </p>
 
 </div> <div align="center">
